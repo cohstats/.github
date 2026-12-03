@@ -44,9 +44,10 @@ See source code [repo](https://github.com/cohstats/coh2stats/tree/master/package
 ## Other projects
 - COH Discord bot [https://github.com/Janne252/coh-replay-analyzer-discord-bot](https://github.com/Janne252/coh-replay-analyzer-discord-bot)
 - CELO Enhanced https://github.com/0xNeffarion/CELO-Enhanced
-- COH3 Replay Parsing https://github.com/ryantaylor/vault
+- COH3 Replay Parsing https://github.com/ryantaylor/cohlib
 - COH3 API projects:
    - https://github.com/ryantaylor/relic_link 
    - https://github.com/AndresGL01/cohpy
+- Relic API https://coh3stats.com/other/relic-api
   
 _Please reach out to us to add your project here_
